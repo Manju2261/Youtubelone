@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <link href="style.css" type="text/css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+        <div class="nav-logo">
+            <div class="menu effect">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="logo border">
+                <img src="images/logo.png" alt="Youtube logo">
+            </div>
+        </div>
+
+        <div class="nav-search">
+            <div class="search-bar">
+                <input type="text" placeholder="Search" class="search-input">
+                <i class="fa-solid fa-magnifying-glass effect"></i>
+            </div>
+            <div class="microphone effect">
+                <i class="fa-solid fa-microphone"></i>
+            </div> 
+        </div>
+
+        <div class="Details">
+            <div class="settings effect">
+                <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+            <div class="sign-in effect">
+                <i class="fa-regular fa-circle-user"></i>
+                <span>Sign in</span> 
+            </div>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="home_icon effect">
+            <i class="fa-solid fa-house"></i>
+            <p>Home</p>
+        </div>
+        <div class="shorts_icon effect">
+            <img src="images/shorts_icon.png">
+            <p>Shorts</p>
+        </div>
+        <div class="subscription_icon effect">
+            <i class="fa-regular fa-square-caret-right"></i>
+            <p>Subscription</p>
+        </div>
+        <div class="you_icon effect">
+            <i class="fa-regular fa-circle-user"></i>
+            <p>You</p>
+        </div>
+    </div>
+
+    <!-- Main Body -->
+    <div class="main_body">
+        <div class="select_area">
+            <ul>
+                <button>All</button>
+                <button>Podcasts</button>
+                <button>Vocal language</button>
+                <button>Music</button>
+                <button>Web Development</button>
+                <button>Mixes</button>
+                <button>News</button>
+                <button>Live</button>
+                <button>AI</button>
+                <button>Software framework</button>
+                <button>Algorithms</button>
+                <button>Dramedy</button>
+                <button>Functions</button>
+                <button>Comedy</button>
+                <button>Asian music</button>
+                <button>Public speaking</button>
+                <button>Recently uploaded</button>
+                <button>Watched</button>
+                <button>New to you</button>
+            </ul>
+        </div>
+        
+        <div class="video_section">
+            <!-- 1.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwjLwR8dSrt6W7ip-OqjWG8l22TxQt9vxo1A&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/MJ_logo.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>18K views . 9 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+            <!-- 2.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="data:image/jpeg;base64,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">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo2.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>20K views . 5 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+             <!--3.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxVjBbHCoW6kKLtawM0v7QBfuatdPkoa2PXg&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo3.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>50K views . 10 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+             <!-- 4.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYlzeSUuXGodnCrrKnEpibxZZAbG9vGmFb-g&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo4.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>2K views . 9 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+             <!-- 5.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKYmbi5iIL_PP0-0zV0MGE0RyYKmMhz5WyOA&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo1.png">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>5K views . 3 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+            <!-- 6.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8ntaMO8di0SjiIeCOkOKmtChbeExu32jMUQ&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo5.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>3K views . 7 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+             <!-- 7.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9NXLsyK1Agd3Z7cDiG62_AU5MQ_p7HEzng&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo2.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>1K views . 9 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+             <!-- 8.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWSNiU36QJ5eeTVoDYmbOiokdBOSPL5oR4xw&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo3.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>25K views . 10 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+             <!-- 9.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJiS9o3IsrN7rtDbSeHv3i61h_rzsshMJZdg&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo4.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>50K views . 10 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+             <!-- 10.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDW7f9fNCO7gcZO9wVlSpPx88KDx9SSVdfew&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo5.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>30K views . 14 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+             <!-- 11.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdqyKF48tABI8omIO3jcoGaxD18ItrHaMaA&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/MJ_logo.jpg">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>8K views . 5 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+             <!-- 12.Single Video Start -->
+            <div class="video_box bg_colour">
+                <div class="video_thumbnail">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr3frS3UCNuqzkDSJLCKxLzf2yHh-PX15_-w&s">
+                </div>
+                <div class="video_details">
+                    <div class="channel-icon">
+                        <img src="images/cmpny_logo1.png">
+                    </div>
+                    <div class="about_video">
+                        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="channel_name">Lorem ipsum dolor</p>
+                        <p><span>20K views . 5 days ago</span></p>
+                    </div>
+                    <div class="video_option">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>  
+                </div>   
+            </div>  
+            <!-- Single Video End -->
+        </div>
+    </div>
+</body>
+</html>
